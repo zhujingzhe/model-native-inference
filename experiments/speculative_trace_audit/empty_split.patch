@@ -1,0 +1,24 @@
+--- a/decode_attention.py
++++ b/decode_attention.py
+@@ -50,6 +50,13 @@
+     d=tl.arange(0,D)
+     kh=head//(HQ//HK)
+     last=tl.load(Start)+token
++    row=(token*HQ+head)*SPLITS+split
++    # The merge reads every split, even after a rollback. Write its empty state.
++    if split*BS > last:
++        tl.store(Parts+row*D+d,tl.full((D,),0.,tl.float32))
++        tl.store(Stats+row*2,-1.e30)
++        tl.store(Stats+row*2+1,0.)
++        return
+     mask=(s<CAP)&(s<=last)
+     q=tl.load(Q+(token*HQ+head)*D+d).to(tl.float32)
+     k=tl.load(K+(kh*CAP+s[:,None])*D+d[None,:],mask[:,None],other=0).to(tl.float32)
+@@ -60,7 +67,6 @@
+     denom=tl.sum(prob,0)
+     value=tl.load(V+(kh*CAP+s[:,None])*D+d[None,:],mask[:,None],other=0).to(tl.float32)
+     numerator=tl.sum(prob[:,None]*value,0)
+-    row=(token*HQ+head)*SPLITS+split
+     tl.store(Parts+row*D+d,numerator)
+     tl.store(Stats+row*2,maximum)
+     tl.store(Stats+row*2+1,denom)

@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "regression_prompts": 96,
+  "regression_draft_configs": 3,
+  "directed_state_tests": 36,
+  "natural_regression_prompts": 6,
+  "synthetic_eos_tests": 3,
+  "same_prefix_exact_cases": 8,
+  "cost_profiles": 96,
+  "cpu_test_runs": [
+    {
+      "command": [
+        "/data1/workspace/jingzhe/miniconda3/envs/llm_infer/bin/python",
+        "-m",
+        "unittest",
+        "test_projections",
+        "-v"
+      ],
+      "stdout": "",
+      "stderr": "test_algo_serialization_preserves_opaque_bytes (test_projections.ProjectionTests.test_algo_serialization_preserves_opaque_bytes) ... ok\ntest_row_shapes_and_values (test_projections.ProjectionTests.test_row_shapes_and_values) ... ok\ntest_top1_agreement_is_not_exact_agreement (test_projections.ProjectionTests.test_top1_agreement_is_not_exact_agreement) ... ok\ntest_unknown_style_fails (test_projections.ProjectionTests.test_unknown_style_fails) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.023s\n\nOK\n",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/data1/workspace/jingzhe/miniconda3/envs/llm_infer/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/data1/workspace/jingzhe/LLM/LLM-view/task_neuron_recovery_20261001",
+        "-p",
+        "test_recovery.py",
+        "-v"
+      ],
+      "stdout": "",
+      "stderr": "test_budget_clamp (test_recovery.CommitTests.test_budget_clamp) ... ok\ntest_eos_bonus (test_recovery.CommitTests.test_eos_bonus) ... ok\ntest_eos_correction (test_recovery.CommitTests.test_eos_correction) ... ok\ntest_eos_in_accepted_prefix (test_recovery.CommitTests.test_eos_in_accepted_prefix) ... ok\ntest_first_difference (test_recovery.CommitTests.test_first_difference) ... ok\ntest_full_accept_bonus (test_recovery.CommitTests.test_full_accept_bonus) ... ok\ntest_paired_constant_ratio (test_recovery.CommitTests.test_paired_constant_ratio) ... ok\ntest_paired_identity (test_recovery.CommitTests.test_paired_identity) ... ok\ntest_partial_reject (test_recovery.CommitTests.test_partial_reject) ... ok\ntest_reject_first (test_recovery.CommitTests.test_reject_first) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.011s\n\nOK\n",
+      "exit_code": 0
+    }
+  ],
+  "timing": {
+    "64": {
+      "records": 48,
+      "prompts": 16,
+      "native_fast_mismatch_prompts": 4
+    },
+    "256": {
+      "records": 48,
+      "prompts": 16,
+      "native_fast_mismatch_prompts": 11
+    }
+  },
+  "completed_runs": 12,
+  "scope": "historical regression and development performance only; no independent final holdout, no universal proof"
+}

@@ -1,0 +1,19 @@
+{
+  "folders": [
+    { "name": "00 文档与结论", "path": "docs" },
+    { "name": "01 双卡流水线与 vLLM 迁移", "path": "LLM_mem/work/inference1" },
+    { "name": "02 neuron_intervention", "path": "LLM-view/neuron_intervention" },
+    { "name": "03 稀疏草稿与框架对照", "path": "LLM-view/sparse_draft_probe" },
+    { "name": "04 类别草稿初测", "path": "LLM-view/task_neuron_specialization_20261001" },
+    { "name": "05 一致性定位与保守修复", "path": "LLM-view/task_neuron_recovery_20261001" },
+    { "name": "06 验证器效率修复", "path": "LLM-view/verification_efficiency_20261002" },
+    { "name": "07 category_draft_recovery训练", "path": "LLM-view/task_neuron_recovery_pilot_20261003" },
+    { "name": "08 MoE 专家内模块观察", "path": "LLM-view/moe_module_probe_20261012" },
+    { "name": "09 MoE 顺序与变量绑定", "path": "LLM-view/moe_order_binding_probe_20261012" },
+    { "name": "10 新实验入口", "path": "experiments" },
+    { "name": "参考 模块发现原项目", "path": "LLM-view/llm-modules" },
+    { "name": "参考 vLLM 源码副本", "path": "LLM_mem/inferworkframe/vllm" },
+    { "name": "历史 路线图与阶段摘要", "path": "AGENT" },
+    { "name": "历史 模型部署", "path": "LLM_fo_os" }
+  ]
+}

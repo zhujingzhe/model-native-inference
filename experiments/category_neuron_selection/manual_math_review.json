@@ -1,0 +1,24 @@
+{
+  "scope": "Post-generation audit of the final-answer suffix of all 16 math prompts x 4 direct methods. This is a secondary human-readable answer audit, not a replacement of frozen last-number scoring, and not a review of every reasoning step.",
+  "source": "results/quality/records.jsonl",
+  "source_run_started": 1790787657.5800529,
+  "reason": "A correct answer can be followed by a contextual number, such as 7300 bottles for 2300 people or $168 for 2 weeks. Last-number parsing misidentifies such answers. Null denotes no completed final answer at the 512-token cap.",
+  "answers": {
+    "test:math:test:233": {"ar": 12, "fullw8": 12, "global": 6, "category": 12},
+    "test:math:test:19": {"ar": 6, "fullw8": 6, "global": 4, "category": null},
+    "test:math:test:49": {"ar": 30, "fullw8": 30, "global": 20, "category": 30},
+    "test:math:test:460": {"ar": 84, "fullw8": 84, "global": 120, "category": 84},
+    "test:math:test:531": {"ar": 66, "fullw8": 66, "global": 14, "category": 96},
+    "test:math:test:1083": {"ar": 2, "fullw8": 2, "global": 9, "category": 2},
+    "test:math:test:1158": {"ar": 7300, "fullw8": 7300, "global": 2000, "category": 400},
+    "test:math:test:870": {"ar": 40, "fullw8": 40, "global": 30, "category": 35},
+    "test:math:test:209": {"ar": 70, "fullw8": 70, "global": 30, "category": 155},
+    "test:math:test:1217": {"ar": 75, "fullw8": 75, "global": null, "category": 75},
+    "test:math:test:786": {"ar": 142, "fullw8": 142, "global": 266, "category": 142},
+    "test:math:test:630": {"ar": 10, "fullw8": 10, "global": 90, "category": 8},
+    "test:math:test:728": {"ar": 40, "fullw8": 40, "global": 50, "category": 60},
+    "test:math:test:1142": {"ar": 9, "fullw8": 9, "global": 20, "category": 17},
+    "test:math:test:1033": {"ar": 2, "fullw8": 2, "global": 3, "category": 2},
+    "test:math:test:708": {"ar": 168, "fullw8": 168, "global": 360, "category": 168}
+  }
+}

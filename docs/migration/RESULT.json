@@ -1,0 +1,597 @@
+{
+  "move_count": 31,
+  "source_text_files": 375,
+  "protected_assets": 2743,
+  "vendor_inventory": {
+    "LLM_mem/inferworkframe/vllm": {
+      "files": 3485,
+      "bytes": 43390428
+    },
+    "LLM-view/llm-modules": {
+      "files": 71,
+      "bytes": 8462068115
+    }
+  },
+  "completed": true,
+  "restored_immutable_snapshot_documents": 3,
+  "active_mechanical_path_edits": 108,
+  "moves": [
+    [
+      "docs",
+      "LLM-Inference/docs"
+    ],
+    [
+      "experiments",
+      "LLM-Inference/experiments"
+    ],
+    [
+      "AGENT",
+      "LLM-Inference/docs/roadmaps"
+    ],
+    [
+      "LLM-view/README.md",
+      "LLM-Inference/README.md"
+    ],
+    [
+      "LLM-view/neuron_intervention",
+      "LLM-Inference/experiments/neuron_intervention"
+    ],
+    [
+      "LLM-view/sparse_draft_probe",
+      "LLM-Inference/experiments/sparse_self_draft"
+    ],
+    [
+      "LLM-view/task_neuron_specialization_20261001",
+      "LLM-Inference/experiments/category_neuron_selection"
+    ],
+    [
+      "LLM-view/task_neuron_recovery_20261001",
+      "LLM-Inference/experiments/speculative_correctness"
+    ],
+    [
+      "LLM-view/verification_efficiency_20261002",
+      "LLM-Inference/experiments/verifier_optimization"
+    ],
+    [
+      "LLM-view/task_neuron_recovery_pilot_20261003",
+      "LLM-Inference/experiments/category_draft_recovery"
+    ],
+    [
+      "LLM-view/moe_module_probe_20261012",
+      "LLM-Inference/experiments/moe_neuron_modules"
+    ],
+    [
+      "LLM-view/moe_order_binding_probe_20261012",
+      "LLM-Inference/experiments/moe_order_binding"
+    ],
+    [
+      "LLM_mem/work/inference1",
+      "LLM-Inference/experiments/dual_gpu_pipeline"
+    ],
+    [
+      "LLM-view/llm-modules",
+      "LLM-Inference/references/llm-modules"
+    ],
+    [
+      "LLM_mem/inferworkframe/vllm",
+      "LLM-Inference/references/vllm"
+    ],
+    [
+      "LLM-view/simple",
+      "LLM-Inference/early_exploration/token_prediction"
+    ],
+    [
+      "LLM-view/prompt",
+      "LLM-Inference/early_exploration/prompt_generation"
+    ],
+    [
+      "LLM_mem/test0",
+      "LLM-Inference/early_exploration/activation_lens"
+    ],
+    [
+      "LLM_mem/test1",
+      "LLM-Inference/early_exploration/early_exit"
+    ],
+    [
+      "LLM_mem/cuda_graph",
+      "LLM-Inference/early_exploration/cuda_graph"
+    ],
+    [
+      "LLM_mem/work/rate",
+      "LLM-Inference/early_exploration/parallel_framework"
+    ],
+    [
+      "LLM_mem/work/baseline",
+      "LLM-Inference/early_exploration/baseline"
+    ],
+    [
+      "LLM_mem/work/infer",
+      "LLM-Inference/early_exploration/parallel_decoder"
+    ],
+    [
+      "LLM_mem/work/inference",
+      "LLM-Inference/early_exploration/clean_decoder"
+    ],
+    [
+      "LLM_mem/work/1,.py",
+      "LLM-Inference/early_exploration/misc/empty_prototype.py"
+    ],
+    [
+      "LLM_mem/earning",
+      "LLM-Inference/early_exploration/unused_placeholder"
+    ],
+    [
+      "LLM_mem/.vscode",
+      "LLM-Inference/early_exploration/old_editor_config"
+    ],
+    [
+      "LLM_mem/README.md",
+      "LLM-Inference/early_exploration/LEGACY_INFERENCE.md"
+    ],
+    [
+      "LLM_mem/test_gpu.py",
+      "LLM-Inference/tools/test_gpu.py"
+    ],
+    [
+      "LLM_mem/inferworkframe/run_vllm_qwen.py",
+      "LLM-Inference/deployment/run_vllm_qwen.py"
+    ],
+    [
+      "LLM_fo_os",
+      "LLM-Inference/deployment/llama3_70b"
+    ]
+  ],
+  "verified_asset_identity": 2743,
+  "mechanical_edits": [
+    {
+      "old": "LLM.code-workspace",
+      "new": "LLM.code-workspace"
+    },
+    {
+      "old": "README.md",
+      "new": "README.md"
+    },
+    {
+      "old": "LLM_mem/README.md",
+      "new": "LLM-Inference/early_exploration/LEGACY_INFERENCE.md"
+    },
+    {
+      "old": "LLM_mem/work/rate/prepare_dataset.py",
+      "new": "LLM-Inference/early_exploration/parallel_framework/prepare_dataset.py"
+    },
+    {
+      "old": "LLM_mem/work/rate/cul.py",
+      "new": "LLM-Inference/early_exploration/parallel_framework/cul.py"
+    },
+    {
+      "old": "LLM_mem/work/inference1/VLLM_MIGRATION_PLAN.md",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/VLLM_MIGRATION_PLAN.md"
+    },
+    {
+      "old": "AGENT/SELF_DRAFT_RESEARCH_ROADMAP_20260929.md",
+      "new": "LLM-Inference/docs/roadmaps/SELF_DRAFT_RESEARCH_ROADMAP_20260929.md"
+    },
+    {
+      "old": "AGENT/SELF_DRAFT_R03_R07_RESULTS_20260930.md",
+      "new": "LLM-Inference/docs/roadmaps/SELF_DRAFT_R03_R07_RESULTS_20260930.md"
+    },
+    {
+      "old": "AGENT/README.md",
+      "new": "LLM-Inference/docs/roadmaps/README.md"
+    },
+    {
+      "old": "AGENT/SELF_DRAFT_EXPERIMENT_RESULTS_20260930.md",
+      "new": "LLM-Inference/docs/roadmaps/SELF_DRAFT_EXPERIMENT_RESULTS_20260930.md"
+    },
+    {
+      "old": "LLM-view/README.md",
+      "new": "LLM-Inference/README.md"
+    },
+    {
+      "old": "LLM-view/task_neuron_specialization_20261001/audit_data_overlap.py",
+      "new": "LLM-Inference/experiments/category_neuron_selection/audit_data_overlap.py"
+    },
+    {
+      "old": "LLM-view/task_neuron_specialization_20261001/REPRODUCE.md",
+      "new": "LLM-Inference/experiments/category_neuron_selection/REPRODUCE.md"
+    },
+    {
+      "old": "LLM-view/task_neuron_specialization_20261001/prepare_data.py",
+      "new": "LLM-Inference/experiments/category_neuron_selection/prepare_data.py"
+    },
+    {
+      "old": "LLM-view/task_neuron_specialization_20261001/common.py",
+      "new": "LLM-Inference/experiments/category_neuron_selection/common.py"
+    },
+    {
+      "old": "LLM-view/task_neuron_specialization_20261001/README.md",
+      "new": "LLM-Inference/experiments/category_neuron_selection/README.md"
+    },
+    {
+      "old": "LLM-view/neuron_intervention/README.md",
+      "new": "LLM-Inference/experiments/neuron_intervention/README.md"
+    },
+    {
+      "old": "LLM-view/verification_efficiency_20261002/REPRODUCE.md",
+      "new": "LLM-Inference/experiments/verifier_optimization/REPRODUCE.md"
+    },
+    {
+      "old": "LLM-view/verification_efficiency_20261002/common.py",
+      "new": "LLM-Inference/experiments/verifier_optimization/common.py"
+    },
+    {
+      "old": "LLM-view/task_neuron_recovery_20261001/recovery_common.py",
+      "new": "LLM-Inference/experiments/speculative_correctness/recovery_common.py"
+    },
+    {
+      "old": "LLM-view/moe_order_binding_probe_20261012/REPRODUCE.md",
+      "new": "LLM-Inference/experiments/moe_order_binding/REPRODUCE.md"
+    },
+    {
+      "old": "LLM-view/moe_order_binding_probe_20261012/analyze_control.py",
+      "new": "LLM-Inference/experiments/moe_order_binding/analyze_control.py"
+    },
+    {
+      "old": "LLM-view/moe_order_binding_probe_20261012/collect.py",
+      "new": "LLM-Inference/experiments/moe_order_binding/collect.py"
+    },
+    {
+      "old": "LLM-view/moe_order_binding_probe_20261012/README.md",
+      "new": "LLM-Inference/experiments/moe_order_binding/README.md"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/roadmap_long_pipeline.py",
+      "new": "LLM-Inference/experiments/sparse_self_draft/roadmap_long_pipeline.py"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/roadmap_long_framework.py",
+      "new": "LLM-Inference/experiments/sparse_self_draft/roadmap_long_framework.py"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/roadmap_long_framework_suite.py",
+      "new": "LLM-Inference/experiments/sparse_self_draft/roadmap_long_framework_suite.py"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/LONG_ROADMAP_REPRODUCE.md",
+      "new": "LLM-Inference/experiments/sparse_self_draft/LONG_ROADMAP_REPRODUCE.md"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/roadmap_long_quality.py",
+      "new": "LLM-Inference/experiments/sparse_self_draft/roadmap_long_quality.py"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/roadmap_long_data.py",
+      "new": "LLM-Inference/experiments/sparse_self_draft/roadmap_long_data.py"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/roadmap_long_context_data.py",
+      "new": "LLM-Inference/experiments/sparse_self_draft/roadmap_long_context_data.py"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/roadmap_r02_report.py",
+      "new": "LLM-Inference/experiments/sparse_self_draft/roadmap_r02_report.py"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/FRAMEWORK_FOLLOWUP_REPRODUCE.md",
+      "new": "LLM-Inference/experiments/sparse_self_draft/FRAMEWORK_FOLLOWUP_REPRODUCE.md"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/README.md",
+      "new": "LLM-Inference/experiments/sparse_self_draft/README.md"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/roadmap_r03_r07_report.py",
+      "new": "LLM-Inference/experiments/sparse_self_draft/roadmap_r03_r07_report.py"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/framework_followup_run.py",
+      "new": "LLM-Inference/experiments/sparse_self_draft/framework_followup_run.py"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/probe.py",
+      "new": "LLM-Inference/experiments/sparse_self_draft/probe.py"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/results/r03_r07_20260930/REPORT.md",
+      "new": "LLM-Inference/experiments/sparse_self_draft/results/r03_r07_20260930/REPORT.md"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/results/r00_audit_20260930/REPORT.md",
+      "new": "LLM-Inference/experiments/sparse_self_draft/results/r00_audit_20260930/REPORT.md"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/results/r02_budget_20260930/REPORT.md",
+      "new": "LLM-Inference/experiments/sparse_self_draft/results/r02_budget_20260930/REPORT.md"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/results/longrun_20260930/code_snapshot/SELF_DRAFT_RESEARCH_ROADMAP_20260929.md",
+      "new": "LLM-Inference/experiments/sparse_self_draft/results/longrun_20260930/code_snapshot/SELF_DRAFT_RESEARCH_ROADMAP_20260929.md"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/results/longrun_20260930/code_snapshot/LONG_ROADMAP_REPRODUCE.md",
+      "new": "LLM-Inference/experiments/sparse_self_draft/results/longrun_20260930/code_snapshot/LONG_ROADMAP_REPRODUCE.md"
+    },
+    {
+      "old": "LLM-view/sparse_draft_probe/results/longrun_20260930/code_snapshot/README.md",
+      "new": "LLM-Inference/experiments/sparse_self_draft/results/longrun_20260930/code_snapshot/README.md"
+    },
+    {
+      "old": "LLM-view/task_neuron_recovery_pilot_20261003/pilot_common.py",
+      "new": "LLM-Inference/experiments/category_draft_recovery/pilot_common.py"
+    },
+    {
+      "old": "LLM-view/task_neuron_recovery_pilot_20261003/REPRODUCE.md",
+      "new": "LLM-Inference/experiments/category_draft_recovery/REPRODUCE.md"
+    },
+    {
+      "old": "LLM-view/moe_module_probe_20261012/REPRODUCE.md",
+      "new": "LLM-Inference/experiments/moe_neuron_modules/REPRODUCE.md"
+    },
+    {
+      "old": "experiments/README.md",
+      "new": "LLM-Inference/experiments/README.md"
+    },
+    {
+      "old": "docs/WORKSPACE_GUIDE.md",
+      "new": "LLM-Inference/docs/WORKSPACE_GUIDE.md"
+    },
+    {
+      "old": "docs/EXPERIMENT_INDEX.md",
+      "new": "LLM-Inference/docs/EXPERIMENT_INDEX.md"
+    },
+    {
+      "old": "docs/CONCLUSIONS.md",
+      "new": "LLM-Inference/docs/CONCLUSIONS.md"
+    },
+    {
+      "old": "docs/ORGANIZATION_20261019.md",
+      "new": "LLM-Inference/docs/ORGANIZATION_20261019.md"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/pyvenv.cfg",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/pyvenv.cfg"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/activate",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/activate"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/activate.csh",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/activate.csh"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/activate.fish",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/activate.fish"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/agent-detector",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/agent-detector"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/cbor2",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/cbor2"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/cffi-gen-src",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/cffi-gen-src"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/cpuinfo",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/cpuinfo"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/cutile-cache",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/cutile-cache"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/detect-installer-test",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/detect-installer-test"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/dotenv",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/dotenv"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/echo_supervisord_conf",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/echo_supervisord_conf"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/email_validator",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/email_validator"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/f2py",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/f2py"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/fastapi",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/fastapi"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/flashinfer",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/flashinfer"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/generate-supervisor-config",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/generate-supervisor-config"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/get_gprof",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/get_gprof"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/get_objgraph",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/get_objgraph"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/hf",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/hf"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/httpx",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/httpx"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/httpx2",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/httpx2"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/huggingface-cli",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/huggingface-cli"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/idna",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/idna"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/isympy",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/isympy"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/jp.py",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/jp.py"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/json-playground",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/json-playground"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/jsonschema",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/jsonschema"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/markdown-it",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/markdown-it"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/mcp",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/mcp"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/mistral_common",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/mistral_common"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/normalizer",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/normalizer"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/numba",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/numba"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/numpy-config",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/numpy-config"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/pidproxy",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/pidproxy"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/pip",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/pip"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/pip3",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/pip3"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/pip3.11",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/pip3.11"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/proton",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/proton"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/proton-viewer",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/proton-viewer"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/pybase64",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/pybase64"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/pygmentize",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/pygmentize"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/run-iket",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/run-iket"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/standard-supervisor",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/standard-supervisor"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/supervisorctl",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/supervisorctl"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/supervisord",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/supervisord"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/tabulate",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/tabulate"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/tiny-agents",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/tiny-agents"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/torchfrtrace",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/torchfrtrace"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/torchrun",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/torchrun"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/tqdm",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/tqdm"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/transformers",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/transformers"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/tvm-ffi-config",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/tvm-ffi-config"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/tvm-ffi-stubgen",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/tvm-ffi-stubgen"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/typer",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/typer"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/undill",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/undill"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/uvicorn",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/uvicorn"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/vllm",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/vllm"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/watchfiles",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/watchfiles"
+    },
+    {
+      "old": "LLM_mem/work/inference1/.venv-vllm030/bin/websockets",
+      "new": "LLM-Inference/experiments/dual_gpu_pipeline/.venv-vllm030/bin/websockets"
+    }
+  ],
+  "git_status_before": {
+    "LLM-view/llm-modules": " M .env.example\n M p1_generate_dataset.py\n M p2_get_activation.py\n M p3_clustering.py\n M p4_iter.py\n M p5_result_objective.py\n M p6_result_prediction.py\n M requirements.txt\n M run.sh\n?? .env\n?? activation_matrix/\n?? dataset/\n?? result_objective/\n?? result_prediction/\n?? sample_labels/\n?? unit_labels/\n?? view_dataset_samples.py\n",
+    "LLM-view/sparse_draft_probe": " M README.md\n?? FRAMEWORK_FOLLOWUP_PROTOCOL.md\n?? FRAMEWORK_FOLLOWUP_REPORT.md\n?? FRAMEWORK_FOLLOWUP_REPRODUCE.md\n?? LONG_ROADMAP_BATCH_AB_REPORT.md\n?? LONG_ROADMAP_FRAMEWORK_REPORT.md\n?? LONG_ROADMAP_MOE_REPORT.md\n?? LONG_ROADMAP_PROGRESS.md\n?? LONG_ROADMAP_PROTOCOL.md\n?? LONG_ROADMAP_QUALITY_REPORT.md\n?? LONG_ROADMAP_REPORT.md\n?? LONG_ROADMAP_REPRODUCE.md\n?? R03_R07_PROTOCOL.md\n?? R03_R07_REPORT.md\n?? ROADMAP_EXPERIMENT_PROTOCOL.md\n?? ROADMAP_EXPERIMENT_REPORT.md\n?? framework_followup_analyze.py\n?? framework_followup_attention.py\n?? framework_followup_kernels.py\n?? framework_followup_micro.py\n?? framework_followup_proposer.py\n?? framework_followup_run.py\n?? framework_followup_suite.py\n?? roadmap_affine.py\n?? roadmap_long_adapter_fit.py\n?? roadmap_long_attention.py\n?? roadmap_long_calibration.py\n?? roadmap_long_calibration_eval.py\n?? roadmap_long_common.py\n?? roadmap_long_components.py\n?? roadmap_long_context_data.py\n?? roadmap_long_context_eval.py\n?? roadmap_long_cost.py\n?? roadmap_long_data.py\n?? roadmap_long_factors.py\n?? roadmap_long_final_analysis.py\n?? roadmap_long_framework.py\n?? roadmap_long_framework_analysis.py\n?? roadmap_long_framework_audit.py\n?? roadmap_long_framework_quality.py\n?? roadmap_long_framework_quality_analysis.py\n?? roadmap_long_framework_quality_sensitivity.py\n?? roadmap_long_framework_suite.py\n?? roadmap_long_groups.py\n?? roadmap_long_head.py\n?? roadmap_long_holdout.py\n?? roadmap_long_library.py\n?? roadmap_long_locality.py\n?? roadmap_long_mechanism.py\n?? roadmap_long_mixed_analysis.py\n?? roadmap_long_mixed_eval.py\n?? roadmap_long_mixed_scores.py\n?? roadmap_long_mixed_trace.py\n?? roadmap_long_moe_analysis.py\n?? roadmap_long_moe_diagnostic.py\n?? roadmap_long_moe_eval.py\n?? roadmap_long_multi_gpu_analysis.py\n?? roadmap_long_pipeline.py\n?? roadmap_long_quality.py\n?? roadmap_long_quality_analysis.py\n?? roadmap_long_quality_merge.py\n?? roadmap_long_quality_sensitivity.py\n?? roadmap_long_report.py\n?? roadmap_long_state_checks.py\n?? roadmap_long_static_eval.py\n?? roadmap_long_vllm_proposer.py\n?? roadmap_r00.py\n?? roadmap_r00_attribution.py\n?? roadmap_r02.py\n?? roadmap_r02_report.py\n?? roadmap_r03_r07.py\n?? roadmap_r03_r07_report.py\n?? test_framework_followup.py\n?? test_roadmap_affine.py\n?? test_roadmap_long.py\n?? test_roadmap_stats.py\n"
+  },
+  "raw_results_rewritten": false,
+  "legacy_symlinks_created": false
+}

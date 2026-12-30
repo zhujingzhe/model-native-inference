@@ -1,0 +1,30 @@
+{
+  "stage_B_cost_gate_passed": false,
+  "stop_training": true,
+  "prompts": 16,
+  "decode_ms_per_token": {
+    "original_fullw8_k8": 8.228212825968743,
+    "75:category:k4": 16.589435050264,
+    "75:category:k8": 18.125083205097962,
+    "repaired_fullw8_k8": 17.174754471015483,
+    "75:global:k4": 16.653900202881132,
+    "ar": 11.544513566020344,
+    "75:global:k8": 18.108751772651598
+  },
+  "category75_all_acceptance": {
+    "4": {
+      "optimistic_ms_per_token": 15.84689919948578,
+      "original_baseline_ms_per_token": 8.228212825968743,
+      "optimistic_speedup": 0.5192317261812167,
+      "verification_only_ms_per_token": 10.621495453516642
+    },
+    "8": {
+      "optimistic_ms_per_token": 16.288229845188283,
+      "original_baseline_ms_per_token": 8.228212825968743,
+      "optimistic_speedup": 0.5051631088322004,
+      "verification_only_ms_per_token": 10.481284671359592
+    }
+  },
+  "next_stage": "stop_cost_ceiling",
+  "scope": "Existing development prompts, same prototype, original fast baseline retained. No causal-neuron, new-test, service, or universal impossibility claim."
+}

@@ -1,0 +1,31 @@
+{
+  "status": "completed_verifier_exploration",
+  "candidate": "selective_lt",
+  "original_q1_ar_unchanged": true,
+  "regression_prompts": 96,
+  "regression_draft_configs": 3,
+  "regression_mismatches": 0,
+  "natural_regression_prompts": 6,
+  "natural_regression_mismatches": 0,
+  "performance_prompts_per_length": 16,
+  "performance_repeats_per_prompt": 3,
+  "lengths": [64, 256],
+  "fullw8_d_speedup_vs_original_ar": {
+    "64": 1.3414102157815444,
+    "256": 1.352469416550283
+  },
+  "category75_k4_d_speedup_vs_original_ar": {
+    "64": 1.3325935269442377,
+    "256": 1.34640595723803
+  },
+  "controlled_recovery_training_started": false,
+  "original_48_gpu_hour_training_plan_complete": false,
+  "fresh_final_holdout_used": false,
+  "framework_adaptation_or_comparison_done": false,
+  "research_increment_accepted": false,
+  "original_cost_stop_reason_resolved": true,
+  "current_gpu_hours": 0.6192706149816513,
+  "previous_gpu_hours": 0.5750437194108963,
+  "total_gpu_hours": 1.1943143343925475,
+  "scope": "single A800 Qwen3-8B BF16 greedy prototype; historical regression and development measurements, no universal losslessness claim"
+}

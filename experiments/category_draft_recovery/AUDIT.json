@@ -1,0 +1,81 @@
+{
+  "tasks": {
+    "math_global": {
+      "steps": 128,
+      "windows": 1024,
+      "packed_bytes": 4370595840
+    },
+    "math_category": {
+      "steps": 128,
+      "windows": 1024,
+      "packed_bytes": 4370595840
+    },
+    "code_global": {
+      "steps": 128,
+      "windows": 1024,
+      "packed_bytes": 4370595840
+    },
+    "code_category": {
+      "steps": 128,
+      "windows": 1024,
+      "packed_bytes": 4370595840
+    }
+  },
+  "trainable_parameters": 19169280,
+  "paired_schedules_equal": true,
+  "initial_lora_same_across_domains": true,
+  "initial_math_reference": "code_global/checkpoint_000.pt; A independently checked against first-step math smoke, B=0 by construction",
+  "actual_w8_changes_and_target_unchanged": {
+    "performance_256": true,
+    "profile_256": true,
+    "regression": true,
+    "natural": true,
+    "windows": true,
+    "performance_64": true
+  },
+  "teacher_prefix_recomputation_bitwise": true,
+  "final_holdout_used": false,
+  "historical_regression": {
+    "prompts": 96,
+    "original_ar_matches": 96,
+    "trained_configs": 8,
+    "trained_decodes": 768,
+    "trained_tokens_compared": 49152,
+    "mismatches": 0
+  },
+  "development_evaluations": {
+    "performance_256": {
+      "prompts": 64,
+      "records": 192,
+      "methods": 10,
+      "token_mismatches": 0,
+      "trained_decodes": 768,
+      "trained_output_tokens_compared": 196608,
+      "eos": null,
+      "truncated": null,
+      "ar_prefix_equal_to_fixed256": null
+    },
+    "performance_64": {
+      "prompts": 64,
+      "records": 192,
+      "methods": 10,
+      "token_mismatches": 0,
+      "trained_decodes": 768,
+      "trained_output_tokens_compared": 49152,
+      "eos": null,
+      "truncated": null,
+      "ar_prefix_equal_to_fixed256": 192
+    },
+    "natural": {
+      "prompts": 64,
+      "records": 64,
+      "methods": 10,
+      "token_mismatches": 0,
+      "trained_decodes": 256,
+      "trained_output_tokens_compared": 38784,
+      "eos": 64,
+      "truncated": 0,
+      "ar_prefix_equal_to_fixed256": 64
+    }
+  }
+}

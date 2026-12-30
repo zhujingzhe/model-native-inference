@@ -1,0 +1,143 @@
+{
+  "jobs": [
+    {
+      "status": "h1_run_001_status.json",
+      "gpus": [
+        "2",
+        "3"
+      ],
+      "seconds": 17.675740480422974,
+      "gpu_hours": 0.009819855822457207,
+      "exit_code": -15,
+      "stop_reason": "external_gpu_process: [['2', 2653045]]"
+    },
+    {
+      "status": "h1_run_002_status.json",
+      "gpus": [
+        "3",
+        "7"
+      ],
+      "seconds": 742.6214785575867,
+      "gpu_hours": 0.4125674880875482,
+      "exit_code": 0,
+      "stop_reason": null
+    },
+    {
+      "status": "h1_smoke_status.json",
+      "gpus": [
+        "2",
+        "4"
+      ],
+      "seconds": 25.862152338027954,
+      "gpu_hours": 0.01436786241001553,
+      "exit_code": 0,
+      "stop_reason": null
+    },
+    {
+      "status": "h2_graph_smoke2_status.json",
+      "gpus": [
+        "2",
+        "3"
+      ],
+      "seconds": 12.787205696105957,
+      "gpu_hours": 0.00710400316450331,
+      "exit_code": 1,
+      "stop_reason": null
+    },
+    {
+      "status": "h2_graph_smoke3_status.json",
+      "gpus": [
+        "3",
+        "7"
+      ],
+      "seconds": 17.04804563522339,
+      "gpu_hours": 0.009471136464012994,
+      "exit_code": 0,
+      "stop_reason": null
+    },
+    {
+      "status": "h2_graph_smoke_status.json",
+      "gpus": [
+        "2",
+        "3"
+      ],
+      "seconds": 11.095602750778198,
+      "gpu_hours": 0.0061642237504323325,
+      "exit_code": 1,
+      "stop_reason": "external_gpu_process: [['3', 2607296]]"
+    },
+    {
+      "status": "h2_margin_05_status.json",
+      "gpus": [
+        "3",
+        "7"
+      ],
+      "seconds": 83.09178256988525,
+      "gpu_hours": 0.04616210142771403,
+      "exit_code": 0,
+      "stop_reason": null
+    },
+    {
+      "status": "h2_minimal_fixed_status.json",
+      "gpus": [
+        "3",
+        "7"
+      ],
+      "seconds": 83.43510150909424,
+      "gpu_hours": 0.04635283417171902,
+      "exit_code": 0,
+      "stop_reason": null
+    },
+    {
+      "status": "h2_run_8401_status.json",
+      "gpus": [
+        "3",
+        "7"
+      ],
+      "seconds": 81.28519248962402,
+      "gpu_hours": 0.045158440272013343,
+      "exit_code": 0,
+      "stop_reason": null
+    },
+    {
+      "status": "h2_run_8402_status.json",
+      "gpus": [
+        "3",
+        "7"
+      ],
+      "seconds": 83.35151314735413,
+      "gpu_hours": 0.04630639619297451,
+      "exit_code": 0,
+      "stop_reason": null
+    },
+    {
+      "status": "h2_run_8403_status.json",
+      "gpus": [
+        "3",
+        "7"
+      ],
+      "seconds": 83.10268807411194,
+      "gpu_hours": 0.0461681600411733,
+      "exit_code": 0,
+      "stop_reason": null
+    },
+    {
+      "status": "h2_smoke_status.json",
+      "gpus": [
+        "2",
+        "3"
+      ],
+      "seconds": 19.258896589279175,
+      "gpu_hours": 0.010699386994043986,
+      "exit_code": 0,
+      "stop_reason": null
+    }
+  ],
+  "guarded_reserved_gpu_hours": 0.7003418887986076,
+  "cpu_test_cuda_context_allowance_gpu_hours": 0.002777777777777778,
+  "conservative_accounted_gpu_hours": 0.7031196665763854,
+  "peak_reserved_gpus": 2,
+  "cap_gpu_hours": 4,
+  "within_cap": true,
+  "note": "Reservation wall time, not SM utilization; failed jobs included. Startup refusal before GPU launch costs zero guarded GPU hours."
+}

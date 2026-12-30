@@ -1,0 +1,56 @@
+{
+  "started": 1790786254.8758817,
+  "completed": [
+    [
+      "run_guarded.py",
+      "--name",
+      "test",
+      "--",
+      "/data1/workspace/jingzhe/miniconda3/envs/llm_infer/bin/python",
+      "evaluate_masks.py",
+      "--stage",
+      "test",
+      "--out",
+      "test",
+      "--repeats",
+      "3",
+      "--width",
+      "50.0",
+      "--variant",
+      "category"
+    ],
+    [
+      "analyze_results.py",
+      "test"
+    ],
+    [
+      "run_guarded.py",
+      "--name",
+      "quality",
+      "--",
+      "/data1/workspace/jingzhe/miniconda3/envs/llm_infer/bin/python",
+      "evaluate_masks.py",
+      "--stage",
+      "quality",
+      "--out",
+      "quality",
+      "--width",
+      "50.0",
+      "--variant",
+      "category"
+    ],
+    [
+      "grade_quality.py",
+      "quality"
+    ],
+    [
+      "-m",
+      "unittest",
+      "test_experiment",
+      "-v"
+    ]
+  ],
+  "active": null,
+  "exit_code": 0,
+  "ended": 1790788610.9810638
+}

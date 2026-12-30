@@ -1,0 +1,41 @@
+{
+  "status": "completed_controlled_validation_no_new_increment",
+  "date": "2026-10-24",
+  "scope": "Real two-GPU controlled block/stage execution, not full-model serving",
+  "h1": {
+    "paired_trials": 1200,
+    "rank_records": 2400,
+    "native_routes_equal": true,
+    "block_hidden_bitwise_equal": true,
+    "finding": "Known mean-completion versus tail/fairness tradeoff; no stable block makespan gain",
+    "evidence": "results/h1_run_002/findings.json",
+    "independent_audit": "H1_AUDIT.md"
+  },
+  "h2": {
+    "primary_records": 1080,
+    "margin_control_records": 360,
+    "fixed_plan_minimal_records": 360,
+    "transferred_bytes_exact": true,
+    "stage_output_tolerance_passed": true,
+    "stage_output_all_bitwise_equal": false,
+    "fixed_confirmation_plans_match": true,
+    "finding": "Shape reuse risk largely addressed by same-shape profiling and safety margin; extra guard has no reliable benefit",
+    "evidence": "results/h2_analysis_002/summary.json"
+  },
+  "cpu_tests_passed": 26,
+  "guarded_jobs_finished": 12,
+  "guarded_reserved_gpu_hours": 0.7003418887986076,
+  "conservative_accounted_gpu_hours": 0.7031196665763854,
+  "peak_reserved_gpus": 2,
+  "gpu_jobs_remaining": false,
+  "new_research_gap_confirmed": false,
+  "serving_speedup_claimed": false,
+  "uncovered": [
+    "Full-model natural prompts and generated answers",
+    "Continuous arrivals and mixed prefill/decode serving",
+    "Full FreeBalance positive-benefit planner",
+    "Serving throughput, TTFT and request SLOs",
+    "Strict full-model output equivalence"
+  ],
+  "next_work_started": false
+}

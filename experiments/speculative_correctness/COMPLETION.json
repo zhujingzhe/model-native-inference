@@ -1,0 +1,25 @@
+{
+  "status": "stopped_at_predeclared_cost_gate",
+  "net_acceleration_achieved": false,
+  "stages": {
+    "A": "passed_declared_correctness_regression",
+    "B": "cost_gate_failed",
+    "C": "not_run_after_B_stop",
+    "D": "not_run_after_B_stop"
+  },
+  "regression_run": "a_regression_resume2",
+  "state_run": "a_state",
+  "cost_run": "b_cost",
+  "regression_prompts_equal": 96,
+  "regression_prompts_total": 96,
+  "gpu_hours_used": 0.5750437194108963,
+  "gpu_hours_limit": 48,
+  "training_executed": false,
+  "new_final_holdout_evaluated": false,
+  "framework_executed": false,
+  "strict_lossless_for_all_inputs_proven": false,
+  "evidence_check": "EVIDENCE_CHECK.json",
+  "report": "REPORT.md",
+  "reproduce": "REPRODUCE.md",
+  "limitation": "The conservative exact-regression verifier is too expensive even under perfect acceptance. This does not rule out other verification implementations or trained neuron selection."
+}

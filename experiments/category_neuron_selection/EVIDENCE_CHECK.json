@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "performance_prompts": 96,
+  "performance_paired_repetitions": 288,
+  "quality_prompts": 96,
+  "quality_generations": 384,
+  "supplemental_code_prompts": 16,
+  "supplemental_code_generations": 64,
+  "training_activation_prompts": 96,
+  "diagnostic_activation_prompts": 48,
+  "all_category_masks_resident": true,
+  "raw_acceptance_and_length_invariants": true,
+  "full_prefill_first_token_equal": true,
+  "deterministic_repeats": true,
+  "policy_frozen_before_test": true,
+  "gpu_interference_detected": false,
+  "scope": "Qwen3-8B, known six-way English task labels, one GPU C1, fixed64-token performance; separate EOS/512-token direct quality. No classifier, vLLM, throughput, broad model, strict-lossless or 2pp-quality claim."
+}

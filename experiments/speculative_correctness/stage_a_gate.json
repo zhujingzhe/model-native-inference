@@ -1,0 +1,10 @@
+{
+  "stage_A_passed": true,
+  "selected_style": "row_linears",
+  "regression_run": "a_regression_resume2",
+  "directed_state_tests": 36,
+  "natural_regression_prompts": 6,
+  "synthetic_eos_cases": 3,
+  "scope": "Historical96 fixed64; directed rollback/cache-boundary tests; six naturalEOS/cap256 regression prompts. Not a universal proof or new held-out quality test.",
+  "next_stage": "B_cost_gate"
+}

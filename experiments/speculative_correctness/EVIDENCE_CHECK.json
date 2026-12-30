@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "regression_prompts": 96,
+  "same_prefix_cases": 24,
+  "gpu_state_cases": 36,
+  "natural_regression_prompts": 6,
+  "synthetic_eos_cases": 3,
+  "cost_prompts": 16,
+  "cost_repeats": 3,
+  "gpu_component_rows": 576,
+  "cpu_test_output": "test_budget_clamp (test_recovery.CommitTests.test_budget_clamp) ... ok\ntest_eos_bonus (test_recovery.CommitTests.test_eos_bonus) ... ok\ntest_eos_correction (test_recovery.CommitTests.test_eos_correction) ... ok\ntest_eos_in_accepted_prefix (test_recovery.CommitTests.test_eos_in_accepted_prefix) ... ok\ntest_first_difference (test_recovery.CommitTests.test_first_difference) ... ok\ntest_full_accept_bonus (test_recovery.CommitTests.test_full_accept_bonus) ... ok\ntest_paired_constant_ratio (test_recovery.CommitTests.test_paired_constant_ratio) ... ok\ntest_paired_identity (test_recovery.CommitTests.test_paired_identity) ... ok\ntest_partial_reject (test_recovery.CommitTests.test_partial_reject) ... ok\ntest_reject_first (test_recovery.CommitTests.test_reject_first) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.014s\n\nOK\n",
+  "gpu_hours": {
+    "A": 0.2316836126645406,
+    "B": 0.3433601067463557,
+    "C": 0.0,
+    "D": 0.0,
+    "reserve": 0.0
+  },
+  "training_executed": false,
+  "new_final_holdout_evaluated": false,
+  "framework_executed": false,
+  "classification": "Correctness passed in declared regression; cost ceiling stops recovery training. Trained neuron increment remains untested."
+}

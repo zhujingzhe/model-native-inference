@@ -1,0 +1,43 @@
+{
+  "physical_migration_complete": true,
+  "moves_completed": 31,
+  "formal_experiment_directories": 9,
+  "dated_formal_experiment_directory_names": 0,
+  "old_root_directories_absent": true,
+  "protected_asset_inode_and_size_checks_passed": 2743,
+  "reference_source_inventory_preserved": true,
+  "preexisting_git_status_entries_preserved": true,
+  "python_sources_parsed": 482,
+  "markdown_files_checked": 109,
+  "local_links_checked": 582,
+  "broken_links": 0,
+  "broken_heading_anchors": 0,
+  "workspace_configuration_valid": true,
+  "relocated_venv_python_prefix_valid": true,
+  "relocated_venv_pip_entrypoint_valid": true,
+  "cpu_test_environment": {
+    "python": "/data1/workspace/jingzhe/miniconda3/envs/llm_infer/bin/python",
+    "CUDA_VISIBLE_DEVICES": "",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "cpu_tests": [
+    {"experiment": "category_draft_recovery", "modules": ["test_pilot"], "passed": 7},
+    {"experiment": "speculative_correctness", "modules": ["test_recovery"], "passed": 10},
+    {"experiment": "verifier_optimization", "modules": ["test_projections"], "passed": 4},
+    {"experiment": "moe_order_binding", "modules": ["test_control"], "passed": 5},
+    {"experiment": "moe_neuron_modules", "modules": ["test_probe"], "passed": 6},
+    {"experiment": "sparse_self_draft", "modules": ["test_probe", "test_roadmap_long", "test_runtime"], "passed": 18},
+    {"experiment": "dual_gpu_pipeline", "modules": ["test_decode_timing"], "passed": 13},
+    {"experiment": "category_neuron_selection", "modules": ["test_experiment"], "passed": 7}
+  ],
+  "cpu_tests_total_passed": 70,
+  "invocation_note": "An initial combined unittest command tried to load test_recovery from the verifier directory and failed module discovery. It was rerun from speculative_correctness; all final commands passed. No source change was needed for this invocation error.",
+  "additional_path_repairs": [
+    "early baseline import now targets ../../experiments/dual_gpu_pipeline",
+    "five early scripts explicitly reference their existing Qwen3-8B model directory"
+  ],
+  "immutable_snapshot_documents_restored_to_original_bytes": 3,
+  "raw_experiment_records_rewritten": false,
+  "gpu_experiments_run": false,
+  "historical_gpu_reproduction_retested": false
+}

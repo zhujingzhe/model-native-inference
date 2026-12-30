@@ -1,0 +1,22 @@
+{
+  "checked_date": "2026-10-23",
+  "python": "3.11.15",
+  "packages": {
+    "torch": "2.13.0",
+    "vllm": "0.30.0",
+    "triton": "3.7.1",
+    "transformers": "5.17.0",
+    "safetensors": "0.8.0",
+    "numpy": "2.3.5"
+  },
+  "devices_for_completed_run": [6, 7],
+  "gpu_name": "NVIDIA A800-SXM4-80GB",
+  "interconnect": "NV8",
+  "model": "/data1/hf_models/Qwen3-30B-A3B-Instruct-2507",
+  "layer_zero_based": 31,
+  "communication_backend": "NCCL all_gather_into_tensor/reduce_scatter_tensor",
+  "expert_backend": "existing vLLM Triton fused_experts BF16",
+  "shape_specific_a800_config_found": false,
+  "optional_packages_absent": ["deep_ep", "pplx_kernels", "nvshmem"],
+  "environment_upgraded": false
+}

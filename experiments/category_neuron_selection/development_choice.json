@@ -1,0 +1,6 @@
+{
+  "width": 50.0,
+  "variant": "category",
+  "screen_speedup_vs_global": 1.0516390129396391,
+  "selection": "largest aggregate D speedup versus matched global, on 12 development prompts only; needs independent confirmation"
+}

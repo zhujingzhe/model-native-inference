@@ -1,0 +1,55 @@
+# Local experiment outputs and downloaded datasets. Keep source, configs and reports.
+results/
+runs/
+outputs/
+artifacts/
+checkpoints/
+logs/
+data/
+data_initial/
+dataset/
+datasets/
+activations/
+masks/
+/experiments/category_draft_recovery/teacher/
+/experiments/category_draft_recovery/training/
+
+# Model weights, tensor dumps and binary datasets.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.arrow
+*.parquet
+*.jsonl
+*.pkl
+*.pickle
+*.log
+*.out
+nohup.out
+*.tmp
+*.swp
+.DS_Store
+
+# Local Python environments and generated caches.
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+.cache-*/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Upstream checkouts have their own version control.
+upstream/
+/references/

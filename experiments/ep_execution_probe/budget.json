@@ -1,0 +1,11 @@
+{
+  "maximum_simultaneous_gpus": 2,
+  "aggregate_gpu_job_wall_limit_seconds": 1200,
+  "run_001_interrupted_wall_seconds": 2.6704466342926025,
+  "run_002_completed_wall_seconds": 23.678114891052246,
+  "total_reserved_gpu_hours": 0.014638089338938394,
+  "gpu4_gpu5_retry_started": false,
+  "unmarked_confirmation_started": false,
+  "scope_extended_after_budget": false,
+  "accounting": "Two selected GPU reservations times guarded job wall time, including imports, loading, compilation and failed startup. Preflight failures reserve no GPU."
+}

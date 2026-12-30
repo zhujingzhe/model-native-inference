@@ -1,0 +1,90 @@
+{
+  "width": 50.0,
+  "variant": "category",
+  "screen_speedup_vs_global": 1.0516390129396391,
+  "selection": "largest aggregate D speedup versus matched global, on 12 development prompts only; needs independent confirmation",
+  "frozen_at": 1790786247.4545035,
+  "validation": {
+    "n_prompts": 48,
+    "n_measurements": 48,
+    "mean_decode_ms": 597.0829146293303,
+    "mean_total_ms": 627.0296331106996,
+    "mean_committed": 3.8693931398416885,
+    "rounds": 758,
+    "accepted": 2175,
+    "comparisons": {
+      "ar": {
+        "speedup": 1.2167083821656604,
+        "latency_reduction": 0.1781103716733946,
+        "speedup_ci95": [
+          1.1781966563904744,
+          1.2566398289798637
+        ],
+        "total_speedup": 1.2056526668846437,
+        "mean_saved_ms": 129.3928724480793
+      },
+      "global": {
+        "speedup": 1.0192882566005528,
+        "latency_reduction": 0.01892325990773347,
+        "speedup_ci95": [
+          0.9975831522654452,
+          1.0423640096121596
+        ],
+        "total_speedup": 1.0180831591326338,
+        "mean_saved_ms": 11.516688469176492
+      },
+      "fullw8_k8": {
+        "speedup": 0.8586959828404243,
+        "latency_reduction": -0.16455651357790857,
+        "speedup_ci95": [
+          0.8341599447212245,
+          0.887517020993602
+        ],
+        "total_speedup": 0.8645438595347368,
+        "mean_saved_ms": -84.37021441447239
+      },
+      "direct_global": {
+        "speedup": 0.632262820952809,
+        "latency_reduction": -0.5816207546301988,
+        "speedup_ci95": [
+          0.6121646579532944,
+          0.6532271775561231
+        ],
+        "total_speedup": 0.6501078361811478,
+        "mean_saved_ms": -219.5695866830647
+      },
+      "direct_fullw8": {
+        "speedup": 0.7623675639945212,
+        "latency_reduction": -0.31170323506468933,
+        "speedup_ci95": [
+          0.7381995676818631,
+          0.7873987132147258
+        ],
+        "total_speedup": 0.7727657808296456,
+        "mean_saved_ms": -141.88626750061908
+      }
+    },
+    "exact_sequence_vs_ar": 36,
+    "mean_prefix_fraction_vs_ar": 0.8707682291666666,
+    "repeat_stable": 48
+  },
+  "test": "96 unseen prompts, 3 fixed-64-token repetitions; independent prompt bootstrap stratified by category",
+  "known_category": "zero-cost ground-truth task label; no best-mask per prompt oracle",
+  "quality": "natural EOS or 512-token cap; direct BF16/full-W8/global/category; frozen numeric parser and isolated MBPP tests",
+  "task_library": "all six category masks resident in final timing; shuffled request order; no per-request weight copies",
+  "quality_claim": "No 2pp quality budget or strict lossless claim",
+  "math_secondary": {
+    "development_mean_D_ms": {
+      "category_k8": 543.3802747866139,
+      "fullw8_k8": 525.1246200641617,
+      "category_k4": 493.38230362627655,
+      "global_k4": 500.0566040398553,
+      "global_k8": 539.2549423268065
+    },
+    "test_both_K4_K8": true,
+    "motivation": "Development suggested math can benefit from half-width; independent-test subgroup confirmation, not a per-prompt oracle",
+    "chosen_category": "category_k4",
+    "chosen_global": "global_k4"
+  },
+  "selection_does_not_change_after_validation": true
+}
